@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOMIX 小半固 P-MAG03｜自帶線半固態行動電源</title>
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --surface: #ffffff;
+      --surface-soft: #efeae2;
+      --ink: #2b2623;
+      --muted: #6c635b;
+      --accent: #9c7a5c;
+      --border: #e3dcd2;
+      --max-w: 860px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 244, 239, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      font-size: 1rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    nav a:hover {
+      color: var(--ink);
+      border-color: var(--border);
+      background: var(--surface);
+    }
+
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.25;
+    }
+
+    .lead {
+      margin: 0 0 18px;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.85rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+    }
+
+    .colors {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .color-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.9rem;
+    }
+
+    .swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    figure {
+      margin: 0;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    figcaption {
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    ul.notes {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      max-width: var(--max-w);
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <div class="brand">YOMIX P-MAG03</div>
+      <nav aria-label="頁面導覽">
+        <a href="#highlights">亮點</a>
+        <a href="#modes">四種充電</a>
+        <a href="#comparison">規格比較</a>
+        <a href="#specs">產品規格</a>
+        <a href="#posters">原圖素材</a>
+        <a href="#notice">安全與保固</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">YOMIX 優迷｜小半固</div>
+      <h1>今天，輕一點出門</h1>
+      <p class="lead">自帶線半固態行動電源（型號 P-MAG03），長寬各 6.5 cm、約 120 g，整合磁吸無線充電、Apple Watch 磁吸與自帶 Type-C 快充線。</p>
+      <div class="chips">
+        <span class="chip">5000mAh / 17.33Wh</span>
+        <span class="chip">半固態電芯</span>
+        <span class="chip">有線快充最高 20W</span>
+        <span class="chip">磁吸無線最高 15W</span>
+        <span class="chip">約 120g</span>
+      </div>
+    </section>
+
+    <section id="highlights">
+      <h2>核心亮點</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>輕巧隨行</h3>
+          <p>尺寸 65 × 65 × 18.8 mm、重量約 120g，可放進小包或口袋，日常通勤與約會攜帶負擔較低。</p>
+        </div>
+        <div class="card">
+          <h3>少帶一條線</h3>
+          <p>自帶 Type-C 線支援有線快充（圖示標註最高 20W），收好後也可作為隨身掛環使用。</p>
+        </div>
+        <div class="card">
+          <h3>電量一目了然</h3>
+          <p>機身側邊配置數位電量顯示，方便掌握剩餘電量。</p>
+        </div>
+        <div class="card">
+          <h3>半固態電芯結構</h3>
+          <p>採用半固態電芯，相較傳統液態電解質可減少可流動電解質與滲漏風險（實際安全表現依原廠與檢測資料為準）。</p>
+        </div>
+      </div>
+
+      <div class="colors" aria-label="配色選項">
+        <span class="color-pill"><span class="swatch" style="background:#f3f1ed;"></span>晨曦白</span>
+        <span class="color-pill"><span class="swatch" style="background:#e7dcd0;"></span>奶茶杏</span>
+        <span class="color-pill"><span class="swatch" style="background:#cbe8dc;"></span>沁芽綠</span>
+        <span class="color-pill"><span class="swatch" style="background:#26292e;"></span>夜幕黑</span>
+      </div>
+    </section>
+
+    <section id="modes">
+      <h2>一顆小半固，四種充電方式</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>01 手機磁吸</h3>
+          <p>輕貼即可補電，磁吸無線充電最高 15W（需搭配相容裝置）。</p>
+        </div>
+        <div class="card">
+          <h3>02 Apple Watch 磁吸</h3>
+          <p>支援手錶貼著充，出門少帶一顆手錶充電器。</p>
+        </div>
+        <div class="card">
+          <h3>03 自帶 Type-C 線</h3>
+          <p>拉開即可充電，平時可收作掛繩／掛環。</p>
+        </div>
+        <div class="card">
+          <h3>04 Type-C 充電孔</h3>
+          <p>提供 1 組 Type-C 孔，支援多元補電情境。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="comparison">
+      <h2>同樣 5000mAh，圖示比較重點</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>項目</th>
+              <th>YOMIX 小半固</th>
+              <th>A 牌（圖示）</th>
+              <th>B 牌（圖示）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>技術 &amp; 認證</td>
+              <td>半固態技術</td>
+              <td>固態技術 + CCC 認證</td>
+              <td>固態技術</td>
+            </tr>
+            <tr>
+              <td>電芯容量</td>
+              <td>5000mAh</td>
+              <td>5000mAh</td>
+              <td>5000mAh</td>
+            </tr>
+            <tr>
+              <td>最高充電速度</td>
+              <td>20W</td>
+              <td>20W</td>
+              <td>20W</td>
+            </tr>
+            <tr>
+              <td>磁吸充電</td>
+              <td>O（MagSafe 磁吸）</td>
+              <td>X</td>
+              <td>O</td>
+            </tr>
+            <tr>
+              <td>Apple Watch 充電</td>
+              <td>O（可充手錶）</td>
+              <td>X</td>
+              <td>X</td>
+            </tr>
+            <tr>
+              <td>自帶線數量</td>
+              <td>1 條</td>
+              <td>無</td>
+              <td>無</td>
+            </tr>
+            <tr>
+              <td>充電孔數量</td>
+              <td>1 Type-C 孔</td>
+              <td>1 Type-C 孔</td>
+              <td>1 Type-C 孔</td>
+            </tr>
+            <tr>
+              <td>支援充電設備</td>
+              <td>4 種</td>
+              <td>2 種</td>
+              <td>2 種</td>
+            </tr>
+            <tr>
+              <td>數字顯示電量</td>
+              <td>O</td>
+              <td>O</td>
+              <td>O</td>
+            </tr>
+            <tr>
+              <td>重量</td>
+              <td>120g</td>
+              <td>110g</td>
+              <td>155g</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="specs">
+      <h2>產品規格與認證資訊</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr><th>品牌</th><td>YOMIX 優迷</td></tr>
+            <tr><th>品名</th><td>自帶線半固態行動電源</td></tr>
+            <tr><th>型號</th><td>P-MAG03</td></tr>
+            <tr><th>尺寸</th><td>65 × 65 × 18.8 mm</td></tr>
+            <tr><th>重量</th><td>約 120g</td></tr>
+            <tr><th>材質</th><td>ABS 樹脂 + PC 塑膠</td></tr>
+            <tr><th>電芯容量</th><td>5000mAh / 17.33Wh</td></tr>
+            <tr><th>額定容量</th><td>5V-3000mAh / 9V-1500mAh / 12V-1000mAh</td></tr>
+            <tr><th>輸入</th><td>15W</td></tr>
+            <tr><th>認證與保障</th><td>BSMI、NCC、產品責任險 3200 萬（依圖示標註）</td></tr>
+            <tr><th>保固與鑑賞</th><td>7 天鑑賞期、1 年保固（依官方公告為準）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="posters">
+      <h2>原圖素材（01–06 / 07–16）</h2>
+      <div class="poster-grid">
+        <figure>
+          <img src="./assets/YOMIX_P-MAG03_01-06_V7.png" alt="YOMIX P-MAG03 商品介紹長圖 01-06" loading="lazy" />
+          <figcaption>YOMIX_P-MAG03_01-06_V7.png — 輕巧尺寸、自帶線、電量顯示與四種充電方式。</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/YOMIX_P-MAG03_07-16_V4.png" alt="YOMIX P-MAG03 商品介紹長圖 07-16" loading="lazy" />
+          <figcaption>YOMIX_P-MAG03_07-16_V4.png — 磁吸、手錶充電、半固態電芯比較、配色、認證與保固。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="notice">
+      <h2>安全使用與退換貨提醒</h2>
+      <ul class="notes">
+        <li>請勿自行拆解、撞擊或丟入火源；避免陽光直射、高溫潮濕環境存放。</li>
+        <li>若發現膨脹、異音、異味、漏液或異常發熱，請立即停止使用並聯繫客服。</li>
+        <li>7 天鑑賞期不等於試用期；退換貨需保持商品本體、配件與原廠包裝完整。</li>
+        <li>本頁內容依提供之商品圖示整理，實際規格、相容性與活動條款請以官方賣場為準。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    YOMIX P-MAG03 Landing Page · Static HTML for Public Repository
+  </footer>
+</body>
+</html>
